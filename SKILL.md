@@ -162,4 +162,8 @@ expected Signature = cba5cf5ec4d4233d206b1b54951e3787350a642f
 
 - Want the full signing rationale and sample walkthrough → `references/signing.md`
 - API-specific quirks → `references/apis/<action>.md`
+  - `get-project-list.md` — first call you'll make; resolves `ProjectId`
+  - `list-um-infer-apikey.md` — enumerate UMInfer/ModelVerse keys
+  - `create-um-infer-apikey.md` — provision a new key (with model allowlist / IP whitelist / limits)
+  - `delete-um-infer-apikey.md` — irreversible removal by `KeyId`
 - New SDK language → UCloud publishes SDKs in Go/Java/Python/JS/PHP; prefer them for production agents, the helper here is for ops / debugging / ad-hoc calls.
