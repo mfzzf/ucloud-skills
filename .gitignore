@@ -1,0 +1,9 @@
+# Secrets / credentials never live in this repo
+# (these are env-var driven — see scripts/ucloud_call.py)
+.env
+.env.*
+secrets.*
+*.key
+__pycache__/
+*.pyc
+.DS_Store
